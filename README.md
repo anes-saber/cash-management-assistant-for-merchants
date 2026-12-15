@@ -58,9 +58,11 @@ See [SECURITY.md](./SECURITY.md) for reporting security issues and
 ## Repository security settings
 
 Private vulnerability reporting, secret scanning with push protection, and
-Dependabot alerts and security updates are enabled for this repository. Add
-branch protection that requires the CI and CodeQL checks before merging. These
-are repository settings and cannot be enabled by files committed here.
+Dependabot alerts and security updates are enabled for this repository. The
+`main` branch requires pull requests and passing CI and CodeQL checks before
+merging. Teams should also require at least one independent review; this repo
+does not mandate approvals so a solo maintainer can merge their own pull
+requests.
 
 ## License
 
