@@ -57,10 +57,10 @@ See [SECURITY.md](./SECURITY.md) for reporting security issues and
 
 ## Repository security settings
 
-For the GitHub repository, enable private vulnerability reporting, secret
-scanning and push protection, Dependabot alerts, and branch protection that
-requires the CI and CodeQL checks before merging. These are repository settings
-and cannot be enabled by files committed here.
+Private vulnerability reporting, secret scanning with push protection, and
+Dependabot alerts and security updates are enabled for this repository. Add
+branch protection that requires the CI and CodeQL checks before merging. These
+are repository settings and cannot be enabled by files committed here.
 
 ## License
 
